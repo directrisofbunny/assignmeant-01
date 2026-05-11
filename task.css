@@ -1,0 +1,274 @@
+@font-face {
+  font-family: hihi;
+  src: url(./URW\ Grotesk\ Light.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+html {
+  height: 100%;
+  width: 100%;
+  background-color: #f8f4f0;
+}
+
+.navSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 25px;
+  padding-right: 25px;
+  padding-bottom: 27px;
+  padding-top: 27px;
+}
+
+#navLogo h1 {
+  font-size: 35px;
+  font-weight: 500;
+  font-family: "Playfair Display";
+}
+
+#navpageSection {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+#navpageSection a {
+  font-size: 18px;
+  text-decoration: none;
+  color: #25343f;
+  font-family: "Montserrat", sans-serif;
+}
+
+#rightsidenav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#rightsidenav button {
+  background: none;
+  outline: none;
+  border: none;
+  font-size: 27px;
+}
+#content {
+  margin-top: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+#content{
+    display: flex;
+    width: 100%;
+}
+#leftContent {
+  width: 40%;
+}
+
+#leaf h1 {
+  font-size: 20px;
+  letter-spacing: 3px;
+  font-family: hihi;
+  font-weight: 400;
+}
+
+#big {
+  padding-left: 10px;
+}
+#big h1 {
+  font-size: 60px;
+  font-weight: 500;
+}
+
+#details {
+  padding: 20px;
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.round {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+}
+#colors {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#colors h3 {
+  font-size: 25px;
+}
+#bottomDown {
+  height: 100px;
+  width: 100px;
+}
+
+#feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.feature-box {
+  width: 140px;
+  text-align: center;
+  border-right: 1px solid rgba(128, 128, 128, 0.568);
+}
+
+.feature-box:last-child {
+  border-right: none;
+}
+
+.icon {
+  width: 45px;
+  height: 45px;
+  margin: auto;
+  border-radius: 50%;
+  background: #e7e4d8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.icon i {
+  color: #6b6b5d;
+  font-size: 15px;
+}
+.feature-box h4 {
+  font-size: 14px;
+  color: #222;
+  line-height: 1.5;
+  font-weight: 500;
+}
+#rightContent{
+    width: 60%;
+    position: relative;
+    display: flex;
+    margin-left: 50px;
+}
+
+#rightContent h3{ 
+  position: absolute;
+  transform: rotate(180deg);
+  writing-mode: vertical-rl;
+  left: 0%;
+  top: 45%;
+  font-family: hihi;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 18px;
+}
+#hero{
+height: 77%;
+width: 60%;
+margin-top: 10px;
+margin-left: 50px;
+border-radius: 20px;
+position: relative;
+box-shadow: 0px 0px 20px rgba(0,0,0,0.4);
+}
+#hero img{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+}
+#price{
+position: absolute;
+background-color: #fafafa;
+border-radius: 30px;
+padding: 5px 15px;
+font-size: 16px;
+top: 15px;
+left: 20px;
+}
+
+#rating{
+position: absolute;
+background-color: #fafafa;
+border-radius: 30px;
+padding: 5px 15px;
+font-size: 16px;
+right: 10px;
+top: 15px;
+}
+#bag{
+    height: 120px;
+    width: 120px;
+    background-color:rgba(24, 80, 24, 0.651);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #fafafa;
+    font-weight: 200;
+    font-size: 20px;
+    position: absolute;
+    left: 78%;
+    bottom: 10px;
+}
+#bag h5{
+margin-top: 5px;
+font-family: hihi;
+font-weight: 300;
+}
+#bag i{
+font-size: 25px;
+font-weight: 200;
+}
+#suggest{
+    width: 30%;
+    height: 75%;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+.minihero{
+    height: 25%;
+    width: 50%;
+    border-radius: 15px;
+     box-shadow: 0px 4px 20px rgba(0,0,0,0.4);
+}
+.minihero:first-child{
+    border: 2px solid black;
+}
+.minihero img{
+    height: 100%;
+    border-radius: 15px;
+    width: 100%;
+}
+#bt{
+  height: 15%;
+  width: 67%;
+  position: absolute;
+  box-shadow: 0px 0px 20px rgba(0,0,0,0.4);
+  left:40px;
+  bottom: 20px;
+  display: flex;
+  border-radius: 20px;
+    padding: 10px;
+  
+}
+.impdetails{
+  height: 100%;
+  width: 33%;
+  color: #6b6b5d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-right: 2px solid #6b6b5d5b;
+}
+.impdetails:last-child{
+  border: none;
+  padding-left: 10px;
+}
+.impdetails i{
+font-size: 25px;
+}
